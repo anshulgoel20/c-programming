@@ -12,10 +12,6 @@ const int rows = height / blockSize;
 
 enum Direction { STOP = 0, LEFT, RIGHT, UP, DOWN };
 
-struct Segment {
-    int x, y;
-    Segment(int x, int y) : x(x), y(y) {}
-};
 
 class Snake {
 public:
